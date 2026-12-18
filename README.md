@@ -17,7 +17,7 @@ Multi-zone campus network designed in Cisco Packet Tracer with VLANs, OSPF, DHCP
 - Access Control Lists (ACLs)
 
 ## Topology
-![Topology](images/topology.png)
+![Topology](topology.png)
 
 ## Files
 - `College_Project.pkt` – Packet Tracer project file
