@@ -18,9 +18,9 @@ Multi-zone campus network designed in Cisco Packet Tracer with VLANs, OSPF, DHCP
 
 ## Project Files
 
-- [Download Packet Tracer Project](College_Project.pkt)
-- [View Project Documentation](College_Project_Documentation.docx)
-- [View Network Topology](topology.png)
+- [Download Packet Tracer Project](./College%20Project.pkt)
+- [View Project Documentation](./College%20Project%20Documentation.docx)
+- [View Network Topology](./topology.png)
 
 ## How to Run
 Open the `.pkt` file in Cisco Packet Tracer 9.x.
