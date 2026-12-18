@@ -16,12 +16,11 @@ Multi-zone campus network designed in Cisco Packet Tracer with VLANs, OSPF, DHCP
 - NAT to an ISP router
 - Access Control Lists (ACLs)
 
-## Topology
-![Topology](topology.png)
+## Project Files
 
-## Files
-- `College_Project.pkt` – Packet Tracer project file
-- `College_Project_Documentation.docx` – documentation with running configs
+- [Download Packet Tracer Project](College_Project.pkt)
+- [View Project Documentation](College_Project_Documentation.docx)
+- [View Network Topology](topology.png)
 
 ## How to Run
 Open the `.pkt` file in Cisco Packet Tracer 9.x.
